@@ -1,0 +1,6 @@
+module.exports = {
+  preset: 'ts-jest',
+  testEnvironment: 'node',
+  setupFiles: ['./tests/setup.ts'],
+  testMatch: ['**/tests/**/*.test.ts'],
+};
